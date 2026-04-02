@@ -8,8 +8,8 @@ export class UsuarioService {
 
   private usuarios: Usuario[] = [
     {id: 1, nombre: "Joel Caza", email: 'je.caza@itq.edu.ec',rol : 'Administrativo'},
-    {id: 2, nombre: "Pedro Caiza", email: 'je.caza@itq.edu.ec',rol : 'Administrativo'},
-    {id: 3, nombre: "Cristina Sasa", email:'je.caza@itq.edu.ec',rol : 'Administrativo'}
+    {id: 2, nombre: "Pedro Caiza", email: 'je.caza@itq.edu.ec',rol : 'Docente'},
+    {id: 3, nombre: "Cristina Sasa", email:'je.caza@itq.edu.ec',rol : 'Estudiante'}
   ];
 
 
