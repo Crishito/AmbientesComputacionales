@@ -1,0 +1,36 @@
+<h2>Lista de Usuarios</h2>
+
+<button (click)="abrirFormulario()">Nuevo Usuario</button>
+
+<app-form-usuarios
+    *ngIf="mostrarFormulario"
+    [usuario]="usuarioSeleccionado"
+    (guardar)="guardarUsuario($event)"
+    (cancelar)="cerrarFormulario()"
+
+></app-form-usuarios>
+<table border="1">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th> 
+      <th>Email</th>
+      <th>Rol</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <!-- Repite una fila de la tabla por cada usuario en la lista 'usuarios' -->
+    <tr *ngFor="let usuario of usuarios">
+      <td>{{ usuario.id }}</td>
+      <td>{{ usuario.nombre }}</td>
+      <td>{{ usuario.email }}</td>
+      <td>{{ usuario.rol }}</td>
+      <td>
+        <button (click)="editarUsuario(usuario)">Editar</button>
+        <button (click)="eliminarUsuario(usuario.id)">Eliminar</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
